@@ -1,0 +1,7 @@
+UNet: 2.08M params | 60000 images | device cpu
+epoch 1/5 | loss 0.1031 | 939s
+epoch 2/5 | loss 0.0555 | 1719s
+epoch 3/5 | loss 0.0500 | 2463s
+epoch 4/5 | loss 0.0474 | 3211s
+epoch 5/5 | loss 0.0459 | 3930s
+done: final loss 0.0459 -> runs/mnist/ema.pt
