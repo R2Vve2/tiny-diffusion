@@ -1,4 +1,4 @@
-"""`python -m tinydiffusion train|sample|denoise-strip`"""
+"""`python -m tinydiffusion train|sample`"""
 
 from __future__ import annotations
 
